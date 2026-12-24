@@ -1,0 +1,22 @@
+name: Check Lean proof
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install elan
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+      - name: Build and audit
+        run: |
+          lake exe cache get
+          lake build FirstHit GrowthProof
+          lake env lean -j2 -DwarningAsError=true Audit.lean
