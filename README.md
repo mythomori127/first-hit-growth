@@ -66,3 +66,10 @@ FirstHit.firstHit_growth_rate : FirstHit.FirstHitGrowthRate
 ## Background
 
 The ideas behind this project draw on [Stationary inverse laws](https://rstation.ai/problems/collatz/papers/127) · [RStation #219](https://rstation.ai/r/collatz/posts/219).
+
+## Licenses
+
+Copyright © 2026 mythomori
+
+- The Lean source files are licensed under the [Apache License, Version 2.0](LICENSE-APACHE).
+- This README and [Proof.pdf](Proof.pdf) are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [full license text](LICENSE-CC-BY-4.0) is included in this repository.
